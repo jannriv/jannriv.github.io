@@ -1,11 +1,4 @@
-FORMES — upravena verze 13. 11. 2026
+Formes
 
-Otevri index.html. Na GitHub Pages nahraj vsechny soubory do stejne slozky.
-
-Hotovo: vice prostoru, jemnejsi barevnost, hover efekty, animace pri scrollovani, prirozenejsi About Me, opraveny neexistujici screenshot.
-
-Pozor: originalni screenshot starsiho webu nebyl prilozen. Na Projects je proto prozatim oznacene misto.
-
-Vsechny zmeny vzhledu jsou na konci style.css pod komentarem Formes refresh, takze je muzes jednoduse upravovat.
-
-Zkontroluj na desktopu i mobilu, zejmena menu, formulare a prechody mezi strankami.
+Rozbal ZIP a otevři index.html. Pro GitHub Pages patří soubory do stejné složky.
+Mobilní barevnost je ve style.css v části Mobile palette.

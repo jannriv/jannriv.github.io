@@ -100,3 +100,23 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 .about-notes article h3{margin:0;font-size:clamp(1.13rem,2vw,1.45rem)}
 .about-notes article p{margin:.4rem 0 0;color:var(--muted);max-width:58ch}
 @media(max-width:760px){.about-intro,.about-notes{grid-template-columns:1fr}}
+
+/* Mobile palette */
+@media (max-width: 760px) {
+  :root { --paper: #fff; --line: #d2cbc5; }
+  .work, .about-origin, .contact-page > div, .steps {
+    background: #fff1eb;
+    border-top: 3px solid var(--orange);
+  }
+  .stage {
+    background-color: #fff8f4;
+    background-image: radial-gradient(#dfc6ba 1px, transparent 1px);
+  }
+  .stage-caption { color: var(--muted); }
+  .viewport { box-shadow: 5px 6px #e7b49f; }
+  .footer {
+    background: #fff;
+    color: var(--ink);
+    border-top: 1px solid var(--line);
+  }
+}
