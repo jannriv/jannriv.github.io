@@ -120,3 +120,49 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
     border-top: 1px solid var(--line);
   }
 }
+
+/* The walkthrough keeps its reading order at every width. */
+.work { grid-template-areas: "intro stage" "notes stage"; grid-template-rows: auto 1fr; }
+.work-copy { grid-area: intro; padding-bottom: 0; }
+.stage { grid-area: stage; }
+.work-notes { grid-area: notes; min-width: 0; padding: 1rem clamp(1.4rem,4vw,3.5rem) 2rem; }
+.work-notes > a { display: inline-block; margin-top: .8rem; }
+
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 32px); }
+  .hero, .lower { grid-template-columns: minmax(0, 1fr); }
+  .hero h1 { font-size: clamp(2.7rem, 9vw, 4.6rem); }
+  .hero h1 span { color: #a53613; }
+  .hero { gap: .9rem; border-bottom: 1px solid var(--line); margin-bottom: 1rem; }
+  .work {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "intro" "stage" "notes";
+    min-height: 0;
+    background: #fff2eb;
+  }
+  .work-copy { display: block; padding: 1.25rem 1rem .8rem; }
+  .work-copy > div:first-child { padding: 0; }
+  .work-notes { padding: .35rem 1rem 1.25rem; }
+  .annotation { margin: 0; }
+  .stage { padding: .9rem 1rem; min-width: 0; background-color: #f6e0d4; }
+  .stage-inner, .viewport { min-width: 0; }
+  .viewport-header { flex-wrap: wrap; padding: .5rem .65rem; }
+  .hotspot { min-height: 48px; }
+  .hotspot[aria-pressed=true] { background: #fff4ec; }
+  .nav .menu:not([hidden]) ~ nav.open {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: .25rem 0;
+  }
+  .nav nav a { display: block; min-height: 44px; padding: .65rem .8rem; }
+  .nav nav.open a + a { border-top: 1px solid var(--line); }
+  .nav nav.open .pill { border-radius: 0; background: #fff2eb; }
+  .service-links a { padding-inline: .75rem; }
+  .service-links a:nth-child(odd) { background: #fff5ef; }
+  .footer { background: #f6ede6; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .hotspot { transition: background-color 160ms ease, border-color 160ms ease; }
+}
